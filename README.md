@@ -7,7 +7,9 @@
 Sofia, Bulgaria
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-valentin--tenev-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/valentin-tenev)
-[![Email](https://img.shields.io/badge/Email-v.tenev10%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:v.tenev10@gmail.com)
+[![Email](https://img.shields.io/badge/Email-v.tenev10%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=v.tenev10@gmail.com)
+
+`v.tenev10@gmail.com`
 
 </div>
 
@@ -83,7 +85,7 @@ What I focused on:
 | --- | --- | --- |
 | [Threadline](https://github.com/Valentin2333/Threadline) · [demo](https://threadl.netlify.app/) | A Reddit-style forum with communities, voting, live notifications and an admin dashboard | React 19, Supabase, Vitest |
 | [Weather App](https://github.com/Valentin2333/Weather-App-React) | Search any city for current weather, a 5-day forecast and a map | React, Vite, OpenWeather API |
-| [PokéBattle](https://github.com/Valentin2333/PokeBattle) | A small Pokémon battle game I used to practise React performance tuning | React, Vitest, React Testing Library |
+| [Sell Your Phone](https://github.com/Valentin2333/Sell-Your-Phone) | A classifieds site for used phones with listings, search, likes, comments and user profiles | Python, Django, PostgreSQL |
 
 ---
 
@@ -118,6 +120,6 @@ Frontend work for several clients, including a corporate website for a German so
 
 <div align="center">
 
-If you're working on something interesting, I'd love to hear about it. Email me at **[v.tenev10@gmail.com](mailto:v.tenev10@gmail.com)** or find me on [LinkedIn](https://linkedin.com/in/valentin-tenev).
+If you're working on something interesting, I'd love to hear about it. Email me at **v.tenev10@gmail.com** or find me on [LinkedIn](https://linkedin.com/in/valentin-tenev).
 
 </div>
