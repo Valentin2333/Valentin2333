@@ -1,92 +1,120 @@
 <div align="center">
 
-# 👋 Hey, I'm Valentin Tenev
+# Valentin Tenev
 
-### Front-End Developer · React JS · TypeScript · Python
+**Software Engineer · Full-stack TypeScript · React, Next.js, Node.js**
 
-[![Gmail](https://img.shields.io/badge/v.tenev10@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:v.tenev10@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/valentin-tenev)
+Sofia, Bulgaria · Software Engineer at [Accedia](https://accedia.com)
 
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-I'm a passionate front-end developer focused on building clean, responsive, and user-friendly web applications. I enjoy working at the intersection of design and code, turning ideas into polished digital experiences.
-
-- 💬 Love talking about **React ecosystems, component architecture, and professional UX**
-- 🤝 Open to collaborating on **Front-End React projects**
-- ⚡ Fun fact: I believe great UX is invisible — you only notice bad UX
-
----
-
-## 🛠️ Tech Stack
-
-#### Front-End
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-#### UI Libraries & Tooling
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-#### Back-End & Tools
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Valentin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Valentin2333&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Valentin2333&layout=compact&theme=tokyonight&hide_border=true)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-valentin--tenev-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/valentin-tenev)
+[![Email](https://img.shields.io/badge/Email-v.tenev10%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:v.tenev10@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## About
 
-### 🧵 [Threadline Forum](https://github.com/Valentin2333/Threadline-Forum)
-> A full-featured Reddit-style community forum. Users can create `t/` communities, post, comment, vote, upload avatars, and receive real-time notifications. Includes an admin dashboard for managing users, posts, and content reports.
+I build full-stack web applications with TypeScript, React and Next.js, from the database schema and API to a tested, accessible UI. I have 2+ years of industry experience delivering production work for clients in media, renewable energy and manufacturing. Right now I build internal tools for a US media company at Accedia.
 
-`React 19` `React Router 7` `Supabase` `Realtime` `Row Level Security` `React Bootstrap` `Vite` `Vitest`
-
----
-
-### 🌤️ [Weather App](https://github.com/Valentin2333/Weather-App-React)
-> A React app that lets users search for any city and view current weather conditions, a 5-day forecast, an interactive map preview, a favorites list, and a °C/°F units toggle.
-
-`React 18` `Vite` `OpenWeather API` `OpenStreetMap` `CSS Modules`
+I care about software that is easy to change: strict types and validation at every boundary, business logic kept pure and unit-tested, and end-to-end tests plus CI on every project. I also work heavily with AI coding agents: I plan with specs and `CLAUDE.md`/`AGENTS.md` files, delegate to sub-agents, and review and test every result before it ships.
 
 ---
 
-### ⚡ [PokéBattle](https://github.com/Valentin2333/PokeBattle)
-> A single-page type-effectiveness arena that loads random Pokémon from the PokéAPI, determines battle outcomes based on type matchups, and tracks scores across sessions. Built with performance in mind using `useMemo`, `useCallback`, and `React.memo`.
+## Featured projects
 
-`React 18` `Vite` `PokéAPI` `Vitest` `React Testing Library` `JavaScript`
+### [Pulse](https://github.com/Valentin2333/Pulse) · Partner health dashboard for B2B account management
+
+An internal tool for Account Managers at a stablecoin card-issuing platform. It turns a book of B2B partners (neobanks, fintechs, wallets, marketplaces) into one ranked list of next actions across health scores, renewals, follow-ups, stakeholders and email, and explains every number it shows.
+
+**[Live demo](https://pulse-partner-health-dashboard.vercel.app/)** · [Source](https://github.com/Valentin2333/Pulse)
+
+<a href="https://pulse-partner-health-dashboard.vercel.app/"><img src="https://raw.githubusercontent.com/Valentin2333/Pulse/main/docs/screenshots/my-day-light.png" alt="Pulse – My Day view" width="720"></a>
+
+- Next.js 16 App Router with Server Components; React 19 `useOptimistic` and `useTransition` make actions feel instant
+- Health, risk, forecast and renewal-playbook logic written as pure, deterministic functions with full unit-test coverage
+- Repository pattern with two interchangeable data sources: an in-memory seed, or Supabase Postgres with row-level security
+- zod validation on every boundary (env, params, forms, server actions, CSV import, REST ingestion API)
+- Playwright E2E on desktop and mobile with an axe WCAG 2.1 AA scan on every page; strict TypeScript, no `any`
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` `Radix UI` `Recharts` `zod` `Supabase` `Vitest` `Playwright` `Biome` `Vercel`
 
 ---
-## 📫 Let's Connect
 
-I'm always open to interesting projects and collaboration opportunities.
+### [Tickmora](https://github.com/Valentin2333/Tickmora) · AI trading workstation
 
-📧 **[v.tenev10@gmail.com](mailto:v.tenev10@gmail.com)**
+A Bloomberg-style trading terminal with live streaming prices, a simulated $10k portfolio, and an AI assistant that analyses your positions and places trades from natural-language chat.
+
+**[Live demo](https://tickmora-trading.vercel.app/)** · [Source](https://github.com/Valentin2333/Tickmora)
+
+- Real-time price streaming over Server-Sent Events, with a geometric Brownian motion simulator or a real market-data API
+- LLM integration through LiteLLM and OpenRouter, using structured outputs so the assistant returns typed trade and watchlist actions
+- Portfolio heatmap (treemap), P&L chart and positions table; responsive layouts for desktop, tablet and mobile
+- Ships as a single Docker container (Next.js static export served by FastAPI), with Playwright E2E tests running against the container
+
+`Next.js` `TypeScript` `Tailwind CSS` `FastAPI` `SSE` `SQLite` `LiteLLM` `OpenRouter` `Docker` `Playwright` `Vercel`
+
+---
+
+### [MarketPlace](https://github.com/Valentin2333/MarketPlace) + [MarketPlace iOS](https://github.com/Valentin2333/MarketPlace-iOS) · Full-stack C2C marketplace
+
+A secondhand marketplace with real-time buyer–seller chat, image uploads, Google sign-in and an admin moderation panel. I first built it on Supabase, then migrated it step by step to my own Node/Express/Postgres backend. The iOS project grows it into a monorepo with a native app.
+
+**[Live demo](https://marketplacec2c.netlify.app/)** (test login: `test@test.com` / `12345678`) · [Web source](https://github.com/Valentin2333/MarketPlace) · [iOS source](https://github.com/Valentin2333/MarketPlace-iOS)
+
+- Custom auth: bcrypt, JWT access tokens with rotating refresh tokens, Google ID-token verification, email password reset
+- Raw `ws` WebSocket server for live chat, unread counts, read receipts and new-listing notices, with client reconnect logic
+- Images compressed on the client and stored in Cloudflare R2; Turnstile bot protection verified on the server
+- iOS app (in progress): Expo and React Native in a pnpm + Turborepo monorepo with shared types and a typed API client, TanStack Query offline cache, documented ADRs
+- GitHub Actions CI for lint, typecheck, unit and API integration tests (Vitest + Supertest) and Playwright smoke tests
+
+`React 19` `TypeScript` `Vite` `Node.js` `Express 5` `PostgreSQL (Neon)` `WebSockets` `JWT` `OAuth` `Cloudflare R2` `Expo` `React Native` `Turborepo` `Vitest`
+
+---
+
+### More projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Threadline](https://github.com/Valentin2333/Threadline) · [demo](https://threadl.netlify.app/) | Reddit-style community forum with real-time notifications, voting, reporting and an admin dashboard | React 19, Supabase (Auth, Realtime, Storage, RLS), Vitest |
+| [Weather App](https://github.com/Valentin2333/Weather-App-React) | City search, 5-day forecast, map preview, favourites and °C/°F toggle | React, Vite, OpenWeather API |
+| [PokéBattle](https://github.com/Valentin2333/PokeBattle) | Type-effectiveness battle arena, tuned with `useMemo`, `useCallback` and `React.memo` | React, Vitest, React Testing Library |
+
+---
+
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | TypeScript, JavaScript (ES2022+), SQL, HTML, CSS, Python |
+| **Frontend** | React 19, Next.js (App Router, Server Components), React Router, Vite, Tailwind CSS, Radix UI, Material UI, React Hook Form, TanStack Query |
+| **Mobile** | React Native, Expo |
+| **Backend** | Node.js, Express, REST APIs, WebSockets, Server-Sent Events, JWT, OAuth 2.0, FastAPI |
+| **Data** | PostgreSQL, Supabase (RLS, Realtime, Edge Functions), SQLite, zod |
+| **Testing** | Vitest, Jest, React Testing Library, Supertest, Playwright, axe |
+| **DevOps & cloud** | Docker, GitHub Actions, Turborepo, pnpm, Vercel, Netlify, Render, Neon, Cloudflare R2 |
+| **AI engineering** | Claude Code (multi-agent workflows, MCP servers, Skills, Hooks), LiteLLM, OpenRouter, structured outputs |
+| **Tooling** | Git, Biome, ESLint, Prettier, Figma, Jira, Linear |
+
+---
+
+## Experience
+
+**Software Engineer · Accedia** · May 2026 – present
+Internal tools for a US media company: reusable React + TypeScript components and responsive interfaces for business workflows.
+
+**Software Engineer · BN Soft** · Feb 2023 – Apr 2025
+Frontend delivery for several clients, including a corporate website for a German solar energy company. Turned Figma designs into mobile-first React + TypeScript interfaces and set up ESLint, Prettier and a feature-branch PR workflow.
+
+**Automation Engineer · Cycle Gets** · May 2025 – May 2026
+Ran robotic welding and laser-cutting automation in a bicycle frame factory, programming robots in FANUC Roboguide and leading the robot operators.
+
+Full CV on [LinkedIn](https://linkedin.com/in/valentin-tenev).
 
 ---
 
 <div align="center">
 
-*"First, solve the problem. Then, write the code."* — John Johnson
+Open to interesting product work and collaborations. Reach me at **[v.tenev10@gmail.com](mailto:v.tenev10@gmail.com)**.
 
 </div>
