@@ -31,19 +31,28 @@ Outside of code you'll usually find me on a downhill bike, skiing or climbing.
 
 ### [Pulse](https://github.com/Valentin2333/Pulse): a daily dashboard for account managers
 
-Account managers at B2B companies have their work spread across a CRM, a BI tool, their inbox and a renewals spreadsheet. Pulse brings it into one place. You open it in the morning and get a ranked list of what to do today, and for every item it tells you *why* it's on the list. I set it at a stablecoin card-issuing company, with partners like neobanks, fintechs and wallets.
+Account managers at B2B companies have their day spread across a CRM, a BI tool, a support desk, their inbox and a renewals spreadsheet. Pulse brings it into one place. You open it in the morning and get a ranked list of what to do today, and every item tells you *why* it's on the list. I set it at a stablecoin card-issuing company whose partners are neobanks, fintechs, wallets and marketplaces.
 
 **[Try the live demo](https://pulse-partner-health-dashboard.vercel.app/)** · [Source code](https://github.com/Valentin2333/Pulse)
 
 <a href="https://pulse-partner-health-dashboard.vercel.app/"><img src="https://raw.githubusercontent.com/Valentin2333/Pulse/main/docs/screenshots/my-day-light.png" alt="Pulse – My Day view" width="720"></a>
 
-What I focused on:
-- **Logic you can trust.** Health scores, risk, forecasts and renewal playbooks are plain functions with no side effects, and every one of them is unit tested.
-- **Fast-feeling UI.** Next.js 16 with Server Components, plus React 19's `useOptimistic` so actions update the screen straight away.
-- **Swappable data layer.** It runs on generated demo data out of the box, or on Supabase Postgres with row-level security once you configure it. The app code doesn't change.
-- **Accessibility from the start.** Playwright tests run every page on desktop and mobile and check each one against WCAG 2.1 AA.
+What's inside:
+- **My Day:** a ranked queue of overdue tasks, reminders, alerts and renewal milestones, each with the reason it's there.
+- **Account 360:** a health score you can explain, 12-month trends, a stakeholder map that flags coverage gaps, and a one-page brief you can print before a quarterly review.
+- **Renewals:** a pipeline board, a 120-day forecast, and a playbook that runs every day and creates prep tasks 120, 90, 60, 30 and 14 days before each renewal.
+- **Data hub:** a CSV import that validates every row, a REST API for pulling data in, and email templates filled with live account numbers.
+- Plus a command palette, six user personas, light and dark mode, and layouts that work from phone to desktop.
 
-`Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` `Radix UI` `Recharts` `zod` `Supabase` `Vitest` `Playwright` `Biome` `Vercel`
+How I built it:
+- **Logic you can trust.** The health score is five weighted parts that always add up to 100, so you can see exactly why an account is at risk. That logic, along with forecasts and the playbook, is written as plain functions with no side effects, and all of it is unit tested.
+- **Fast-feeling UI.** Next.js 16 with Server Components, plus React 19's `useOptimistic` so actions show up on screen straight away.
+- **Swappable data layer.** Out of the box it runs on generated demo data. Add Supabase and everything is saved in Postgres with row-level security, without changing the app code.
+- **Validation everywhere.** zod checks every input: environment variables, URL params, forms, server actions, CSV rows and API requests.
+- **Runs on Vercel or Kubernetes.** The live demo is on Vercel, with a daily cron job for the playbook. I also wrote a multi-stage Dockerfile and Kubernetes manifests (Deployment, Service, CronJob, ConfigMap, Secret) to run the same app on a local kind cluster.
+- **Accessibility checked by tests.** Playwright runs every page on desktop and mobile, and scans each one against WCAG 2.1 AA.
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` `Radix UI` `Recharts` `zod` `Supabase` `PostgreSQL` `Vitest` `Playwright` `Biome` `Docker` `Kubernetes` `Vercel`
 
 ---
 
@@ -99,7 +108,7 @@ What I focused on:
 | **Backend** | Node.js, Express, REST, WebSockets, Server-Sent Events, JWT, OAuth, FastAPI |
 | **Data** | PostgreSQL, Supabase, SQLite, zod |
 | **Testing** | Vitest, Jest, React Testing Library, Supertest, Playwright |
-| **DevOps** | Docker, GitHub Actions, Turborepo, Vercel, Netlify, Render, Cloudflare R2 |
+| **DevOps** | Docker, Kubernetes (kind), GitHub Actions, Turborepo, Vercel (incl. Cron), Netlify, Render, Cloudflare R2 |
 | **AI** | Claude Code (sub-agents, MCP, Skills, Hooks), LiteLLM, OpenRouter |
 | **Tools** | Git, Biome, ESLint, Prettier, Figma, Jira, Linear |
 
