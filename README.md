@@ -29,6 +29,33 @@ Outside of code you'll usually find me on a downhill bike, skiing or climbing.
 
 ## Projects I'm proud of
 
+### [AI Support Copilot](https://github.com/Valentin2333/AI-support-copilot): an AI agent that drafts customer support replies
+
+A small online store gets a customer email. An AI agent reads it, works out what the customer wants, looks up their order, finds the store policies that apply and drafts a reply that cites them. If the customer attached an invoice or a receipt, the agent reads that too. A person still has the final say: anything involving money, and anything that looks suspicious, waits in a dashboard for an operator to approve, edit or reject.
+
+**[Try the live demo](https://support-copilot-demo.westus2.cloudapp.azure.com)** (the password is on the sign-in page) · [Source code](https://github.com/Valentin2333/AI-support-copilot)
+
+<a href="https://support-copilot-demo.westus2.cloudapp.azure.com"><img src="https://raw.githubusercontent.com/Valentin2333/AI-support-copilot/main/docs/screenshots/readme/inbox-light-1440.png" alt="AI Support Copilot – the approval queue with a refund request open" width="720"></a>
+
+What's inside:
+- **An agent with fixed steps.** Built with LangGraph: read attachments, classify, look up the order, search policies, draft. Its state is saved in Postgres after every step, so a ticket can wait for a person even across restarts.
+- **Answers grounded in policy.** Store policies are split by heading and searched with pgvector, and every citation in a draft is stored with a hash of the text it quotes.
+- **Invoices and receipts read into checked fields.** PDFs are read from their text, scans and photos with a vision model. Code then checks the order number, total, currency and date against the real order, and anything that doesn't match is flagged for a person.
+- **A trace for every ticket.** Each step of the agent is shown on a timeline with its time, tokens, retries and cost.
+- **A dashboard for operators** in Next.js 16, with light and dark themes, keyboard shortcuts and a form for sending test emails.
+
+How I built it:
+- **The model can't approve anything.** Whether a reply needs a person is decided by plain code, not the LLM. A reply only goes out on its own if code built it from verified facts. Every draft the model writes is reviewed.
+- **Customer text is treated as untrusted.** Emails and documents go into escaped data blocks, never into instructions, and a prompt-injection check runs on both.
+- **Measured, not guessed.** An eval suite of 120 labelled emails, 56 of them adversarial, runs in CI and fails the build if a single unsafe reply would be sent. I also checked the LLM judge against two other models before trusting its scores. It turned out to be too generous on whether replies were grounded, so I don't quote those scores yet.
+- **Cost under control.** Every LLM call is logged with tokens, cost and latency, and a daily budget is checked before each real call. The public demo has a $1 daily cap and resets every night.
+- **Safe to wire up to email.** n8n handles incoming mail and sending through signed, replay-resistant webhooks, and an outbox makes sure a reply is never sent twice by accident.
+- **Built with a team of AI agents.** Claude orchestrated the work, and every change went through a pull request with CI, a code review agent and, for the dashboard, an independent design review. The main decisions are written down as ADRs.
+
+`Python` `FastAPI` `LangGraph` `LiteLLM` `OpenRouter` `PostgreSQL` `pgvector` `Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` `n8n` `Docker` `Caddy` `Azure` `GitHub Actions`
+
+---
+
 ### [Pulse](https://github.com/Valentin2333/Pulse): a daily dashboard for account managers
 
 Account managers at B2B companies have their day spread across a CRM, a BI tool, a support desk, their inbox and a renewals spreadsheet. Pulse brings it into one place. You open it in the morning and get a ranked list of what to do today, and every item tells you *why* it's on the list. I set it at a stablecoin card-issuing company whose partners are neobanks, fintechs, wallets and marketplaces.
@@ -106,10 +133,10 @@ What I focused on:
 | **Frontend** | React, Next.js, React Router, Vite, Tailwind CSS, Radix UI, Material UI, React Hook Form, TanStack Query |
 | **Mobile** | React Native, Expo |
 | **Backend** | Node.js, Express, REST, WebSockets, Server-Sent Events, JWT, OAuth, FastAPI |
-| **Data** | PostgreSQL, Supabase, SQLite, zod |
+| **Data** | PostgreSQL, pgvector, Supabase, SQLite, zod |
 | **Testing** | Vitest, Jest, React Testing Library, Supertest, Playwright |
-| **DevOps** | Docker, Kubernetes (kind), GitHub Actions, Turborepo, Vercel (incl. Cron), Netlify, Render, Cloudflare R2 |
-| **AI** | Claude Code (sub-agents, MCP, Skills, Hooks), LiteLLM, OpenRouter |
+| **DevOps** | Docker, Kubernetes (kind), GitHub Actions, Turborepo, Vercel (incl. Cron), Netlify, Render, Azure, Caddy, Cloudflare R2 |
+| **AI** | Claude Code (sub-agents, MCP, Skills, Hooks), LangGraph, RAG, LLM evals, LiteLLM, OpenRouter, n8n |
 | **Tools** | Git, Biome, ESLint, Prettier, Figma, Jira, Linear |
 
 ---
@@ -128,6 +155,10 @@ Frontend work for several clients, including a corporate website for a German so
 ---
 
 <div align="center">
+
+If you're working on something interesting, I'd love to hear about it. Email me at **v.tenev10@gmail.com** or find me on [LinkedIn](https://linkedin.com/in/valentin-tenev).
+
+</div>
 
 If you're working on something interesting, I'd love to hear about it. Email me at **v.tenev10@gmail.com** or find me on [LinkedIn](https://linkedin.com/in/valentin-tenev).
 
